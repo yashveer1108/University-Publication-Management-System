@@ -36,3 +36,14 @@ build/
 
 ### Mac OS ###
 .DS_Store
+# Additional exclusions
+.idea/
+.env
+.env.*
+!.env.example
+*.log
+*.pem
+*.key
+*.class
+node_modules/
+*.zip
