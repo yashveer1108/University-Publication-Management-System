@@ -41,5 +41,5 @@ Export to BibTeX/APA/IEEE formats
 
 📧 Author
 
-Tapendra Verma
+Yashveer Singh Chandel
 B.Tech CSE, Jaypee University of Engineering and Technology
